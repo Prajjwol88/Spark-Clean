@@ -5,7 +5,7 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "node --test --test-concurrency=1 tests/*.test.js",
+    "test": "node --test --test-concurrency=1 --test-reporter=spec --test-reporter-destination=stdout --test-reporter=./tests/testdox-reporter.js --test-reporter-destination=tests/logs/testdox.txt tests/*.test.js",
     "set-password": "node tools/set-password.js"
   },
   "author": "Bibek",

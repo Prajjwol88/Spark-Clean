@@ -1,0 +1,225 @@
+SparkClean - test results (03/12/2026, 10:52:32)
+
+clsStaff
+ [x] Instance OK
+ [x] Staff no property OK
+ [x] Full name property OK
+ [x] Email property OK
+ [x] Phone property OK
+ [x] Job role property OK
+ [x] Start date property OK
+ [x] Hourly rate property OK
+ [x] Is manager property OK
+ [x] Active property OK
+ [x] New staff is active by default
+ [x] Valid method OK
+ [x] Valid lists every problem
+ [x] Full name min less one
+ [x] Full name min
+ [x] Full name min plus one
+ [x] Full name max less one
+ [x] Full name max
+ [x] Full name max plus one
+ [x] Full name mid
+ [x] Full name extreme max
+ [x] Full name only spaces
+ [x] Email min less one
+ [x] Email min
+ [x] Email max less one
+ [x] Email max
+ [x] Email max plus one
+ [x] Email mid
+ [x] Email extreme max
+ [x] Email no at sign
+ [x] Email no domain
+ [x] Email with space
+ [x] Phone blank allowed
+ [x] Phone missing allowed
+ [x] Phone min
+ [x] Phone max less one
+ [x] Phone max
+ [x] Phone max plus one
+ [x] Phone mid
+ [x] Phone extreme max
+ [x] Phone international format OK
+ [x] Phone letters rejected
+ [x] Job role min less one
+ [x] Job role min
+ [x] Job role min plus one
+ [x] Job role max less one
+ [x] Job role max
+ [x] Job role max plus one
+ [x] Job role mid
+ [x] Job role extreme max
+ [x] Start date extreme min
+ [x] Start date min less one
+ [x] Start date min
+ [x] Start date min plus one
+ [x] Start date mid
+ [x] Start date max less one
+ [x] Start date max
+ [x] Start date max plus one
+ [x] Start date extreme max
+ [x] Start date invalid data
+ [x] Start date not a real day
+ [x] Hourly rate extreme min
+ [x] Hourly rate min less one
+ [x] Hourly rate min
+ [x] Hourly rate min plus one
+ [x] Hourly rate mid
+ [x] Hourly rate max less one
+ [x] Hourly rate max
+ [x] Hourly rate max plus one
+ [x] Hourly rate extreme max
+ [x] Hourly rate whole number OK
+ [x] Hourly rate three decimal places
+ [x] Hourly rate invalid data
+ [x] Hourly rate blank
+
+clsStaffCollection
+ [x] Instance OK
+ [x] Staff list OK
+ [x] Count property OK
+ [x] This staff property OK
+ [x] List and count from database OK
+ [x] Find method OK
+ [x] Find not found
+ [x] Add method OK
+ [x] Update method OK
+ [x] Update not found
+ [x] Update keeps status
+ [x] Deactivate and activate OK
+ [x] Set active not found
+ [x] Delete active staff refused
+ [x] Delete inactive staff OK
+ [x] Delete not found
+ [x] Email in use found
+ [x] Email in use ignores own record
+ [x] Email in use new email
+ [x] Duplicate email blocked by database
+ [x] Filter by name or email found
+ [x] Filter by email found
+ [x] Filter by name or email none found
+ [x] Filter active only
+ [x] Filter inactive only
+ [x] Filter unknown status shows all
+ [x] Filter blocks SQL injection
+ [x] Script in name stored as plain text
+
+clsStaffLogin
+ [x] Hash is not the password
+ [x] Same password gives different hash
+ [x] Owner login OK
+ [x] Owner login ignores case of username
+ [x] Wrong password rejected
+ [x] Team member prajjwol rejected
+ [x] Team member sushil rejected
+ [x] Blank login rejected
+ [x] Old shared login rejected
+
+clsStock
+ [x] Instance OK
+ [x] Product no property OK
+ [x] Product name property OK
+ [x] Category property OK
+ [x] Price property OK
+ [x] Quantity in stock property OK
+ [x] Date added property OK
+ [x] Available property OK
+ [x] Valid method OK
+ [x] Product name min less one
+ [x] Product name min
+ [x] Product name min plus one
+ [x] Product name max less one
+ [x] Product name max
+ [x] Product name max plus one
+ [x] Product name mid
+ [x] Product name extreme max
+ [x] Category min less one
+ [x] Category min
+ [x] Category min plus one
+ [x] Category max less one
+ [x] Category max
+ [x] Category max plus one
+ [x] Category mid
+ [x] Category extreme max
+ [x] Price extreme min
+ [x] Price min less one
+ [x] Price min
+ [x] Price min plus one
+ [x] Price mid
+ [x] Price max less one
+ [x] Price max
+ [x] Price max plus one
+ [x] Price extreme max
+ [x] Price too many decimals
+ [x] Price invalid data
+ [x] Quantity extreme min
+ [x] Quantity min less one
+ [x] Quantity min
+ [x] Quantity min plus one
+ [x] Quantity mid
+ [x] Quantity max less one
+ [x] Quantity max
+ [x] Quantity max plus one
+ [x] Quantity invalid data
+ [x] Date added extreme min
+ [x] Date added min less one
+ [x] Date added min
+ [x] Date added min plus one
+ [x] Date added today
+ [x] Date added tomorrow
+ [x] Date added extreme max
+ [x] Date added invalid data
+ [x] Date added not real date
+ [x] Hazard warning property OK
+ [x] Hazard warning default blank
+ [x] Hazard warning not given OK
+ [x] Hazard warning blank OK
+ [x] Hazard warning min plus one
+ [x] Hazard warning mid
+ [x] Hazard warning max less one
+ [x] Hazard warning max
+ [x] Hazard warning max plus one
+ [x] Hazard warning extreme max
+
+clsStockCollection
+ [x] Instance OK
+ [x] Stock list OK
+ [x] Count property OK
+ [x] This stock property OK
+ [x] List and count from database OK
+ [x] Find method OK
+ [x] Find not found
+ [x] Add method OK
+ [x] Update method OK
+ [x] Delete method OK
+ [x] Delete product on order marks unavailable
+ [x] Report by name or category none found
+ [x] Report by name or category found
+ [x] Report available only in stock
+ [x] Low stock report OK
+ [x] Add with hazard warning OK
+ [x] Update hazard warning OK
+ [x] Hazard warning shown on shop
+ [x] Filter blocks SQL injection
+ [x] Script in product name stored as plain text
+
+clsStockLog
+ [x] Instance OK
+ [x] Count starts at zero
+ [x] Valid method OK
+ [x] Valid every action OK
+ [x] Valid wrong action
+ [x] Valid product no zero
+ [x] Valid product no not number
+ [x] Valid product name blank
+ [x] Valid product name max
+ [x] Valid product name max plus one
+ [x] Valid changed by blank
+ [x] Add method OK
+ [x] Add invalid rejected
+ [x] Load all newest first
+ [x] Log entry stored as plain text
+
+Total: 210 tests, 210 passed, 0 failed
