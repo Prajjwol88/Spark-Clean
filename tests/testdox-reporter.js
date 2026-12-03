@@ -1,4 +1,4 @@
-// Test reporter: writes every test result to tests/logs/testdox.txt (testdox style)
+// Test reporter: writes my Stock Management test results to tests/logs/testdox.txt (testdox style)
 // [x] = passed, [ ] = failed. Used by "npm test" (see the test script in package.json).
 const path = require('path');
 
@@ -19,6 +19,9 @@ function readable(name) {
     .replace(/^./, (c) => c.toUpperCase());
 }
 
+// only my Stock Management test files go into the log
+const MY_FILES = ['tstStock.test.js', 'tstStockCollection.test.js', 'tstStockLog.test.js', 'tstStaffLogin.test.js'];
+
 module.exports = async function* testdoxReporter(source) {
   const groups = new Map();
   let pass = 0;
@@ -27,6 +30,7 @@ module.exports = async function* testdoxReporter(source) {
     if (event.type !== 'test:pass' && event.type !== 'test:fail') continue;
     const data = event.data;
     if (data.details && data.details.type === 'suite') continue;
+    if (!MY_FILES.includes(path.basename(data.file || ''))) continue;
     const group = groupName(data.file);
     if (!group || data.name === data.file) continue;
     if (!groups.has(group)) groups.set(group, []);
@@ -34,7 +38,7 @@ module.exports = async function* testdoxReporter(source) {
     if (ok) pass++; else fail++;
     groups.get(group).push(` [${ok ? 'x' : ' '}] ${readable(data.name)}`);
   }
-  let out = `SparkClean - test results (${new Date().toLocaleString('en-GB')})\n\n`;
+  let out = `SparkClean - Stock Management test results (Bibek) (${new Date().toLocaleString('en-GB')})\n\n`;
   for (const [group, lines] of groups) out += `${group}\n${lines.join('\n')}\n\n`;
   out += `Total: ${pass + fail} tests, ${pass} passed, ${fail} failed\n`;
   yield out;
