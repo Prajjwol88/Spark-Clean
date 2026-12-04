@@ -50,10 +50,10 @@ async function loadClients() {
 function renderClients() {
   const search = document.getElementById("search").value.toLowerCase();
   const filtered = clients.filter(client =>
-    client.fullName.toLowerCase().includes(search) ||
-    client.email.toLowerCase().includes(search)
-  );
-
+  String(client.clientId) === search ||
+  client.fullName.toLowerCase().includes(search) ||
+  client.email.toLowerCase().includes(search)
+);
   document.getElementById("total").textContent = clients.length;
   document.getElementById("active").textContent =
     clients.filter(client => client.isActive).length;
